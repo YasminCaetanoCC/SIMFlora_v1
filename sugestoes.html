@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugestões - SIMFLORA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="img/Group.svg" alt="SIMFLORA" class="logo-icon" /> SIMFLORA
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="apresentacao.html">Apresentação</a></li>
+                    <li><a href="download.html">Download</a></li>
+                    <li><a href="sugestoes.html" class="ativo">Sugestões</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="login.html" class="btn-nav-destaque">Cadastre-se</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="sugestoes-main conteudo-extra-section">
+        
+        <div class="sugestoes-hero">
+            <span class="badge-tag"><span class="badge-dot"></span> ECOSYSTEM FEEDBACK</span>
+            <h1 class="titulo-principal">
+                Centro de Evolução <span class="destaque-verde">Colaborativa</span>
+            </h1>
+            <p class="descricao-principal">
+                Ajude a moldar o futuro do monitoramento ambiental. Envie suas sugestões de módulos, novas funcionalidades ou reporte inconsistências técnicas para aprimorarmos nossa rede de telemetria.
+            </p>
+        </div>
+
+        <div class="sugestoes-grid-top">
+            
+            <div class="bento-card form-card">
+                <div class="card-header-flex">
+                    <div class="icon-box-small">📝</div>
+                    <h2>Nova Proposta</h2>
+                </div>
+                
+                <form class="proposta-form" action="#" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Tipo de Contribuição</label>
+                            <select class="dark-input">
+                                <option>Novo Módulo</option>
+                                <option>Melhoria de UI/UX</option>
+                                <option>Reporte de Bug</option>
+                                <option>Integração de Dados</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>ID do Pesquisador (Opcional)</label>
+                            <input type="text" class="dark-input" placeholder="ORCID / ID Instituição">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Título da Proposta</label>
+                        <input type="text" class="dark-input" placeholder="Ex: Integração de Sensores LiDAR em Tempo Real">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Descrição Técnica</label>
+                        <textarea class="dark-input textarea-tall" placeholder="Descreva os requisitos técnicos, impacto esperado e referências bibliográficas se houver..."></textarea>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <span class="form-aviso"><span class="badge-dot" style="background: #a0aab2; box-shadow: none;"></span> Submissão será revisada por comitê técnico.</span>
+                        <button type="submit" class="btn-neon">Enviar Sugestão</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="sugestoes-sidebar">
+                
+                <div class="bento-card">
+                    <h3 class="sidebar-title">Diretrizes de Envio</h3>
+                    <ul class="diretrizes-lista">
+                        <li>
+                            <span class="icon-verde">✓</span>
+                            <div>
+                                <strong>Clareza Técnica</strong>
+                                <p>Use terminologia padrão e especifique APIs ou protocolos sugeridos.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="icon-verde">📊</span>
+                            <div>
+                                <strong>Impacto Ambiental</strong>
+                                <p>Priorize sugestões que otimizem a precisão dos dados de conservação.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="icon-verde">🔄</span>
+                            <div>
+                                <strong>Reprodutibilidade</strong>
+                                <p>Para bugs, inclua logs ou passos detalhados de reprodução.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bento-card">
+                    <div class="card-header-flex">
+                        <h3 class="sidebar-title" style="margin:0;">Status da Evolução</h3>
+                        <div class="icon-box-mini">📈</div>
+                    </div>
+                    
+                    <div class="status-item">
+                        <div class="status-header">
+                            <span class="status-badge verde">EM ANÁLISE</span>
+                            <span class="status-id">ID #402</span>
+                        </div>
+                        <p class="status-desc">Visualização 3D de Dossel Florestal</p>
+                        <div class="progress-bar"><div class="progress-fill verde" style="width: 30%;"></div></div>
+                    </div>
+
+                    <div class="status-item">
+                        <div class="status-header">
+                            <span class="status-badge ciano">ROADMAP Q3</span>
+                            <span class="status-id">ID #389</span>
+                        </div>
+                        <p class="status-desc">Exportação de Dados em Formato GeoJSON</p>
+                        <div class="progress-bar"><div class="progress-fill ciano" style="width: 0%;"></div></div>
+                    </div>
+
+                    <div class="status-item">
+                        <div class="status-header">
+                            <span class="status-badge cinza">CONCLUÍDO</span>
+                            <span class="status-id">ID #375</span>
+                        </div>
+                        <p class="status-desc" style="color: #6a7682;">Filtro de Ruído Telemétrico Avançado</p>
+                        <div class="progress-bar"><div class="progress-fill cinza" style="width: 100%;"></div></div>
+                    </div>
+                    
+                    <a href="#" class="link-acao cinza" style="display: block; text-align: center; margin-top: 20px;">Ver Roadmap Completo</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bento-card forum-section" style="margin-top: 24px;">
+            <div class="forum-header-row">
+                <div>
+                    <div class="card-header-flex" style="margin-bottom: 8px;">
+                        <div class="icon-box-small">💬</div>
+                        <h2 style="margin:0;">Fórum de Discussão Técnica</h2>
+                    </div>
+                    <p style="color: #a0aab2; font-size: 13px;">Troque conhecimentos e colabore em soluções para os desafios da biodiversidade.</p>
+                </div>
+                <a href="#" class="btn-download primary" style="padding: 10px 18px;">+ Novo Tópico</a>
+            </div>
+
+            <div class="forum-list">
+                <div class="forum-item">
+                    <div class="forum-item-main">
+                        <h4>Otimização de Redes LoRa em Dossel Denso</h4>
+                        <span class="forum-meta">👤 Dr. Fulano A &nbsp;•&nbsp; 🕒 2h atrás</span>
+                    </div>
+                    <div class="forum-item-stats">
+                        <div class="forum-tags">
+                            <span class="tag verde">Hardware</span>
+                            <span class="tag azul">Conectividade</span>
+                        </div>
+                        <div class="forum-numbers">
+                            <span>💬 24</span>
+                            <span>👁️ 1.2k</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="forum-item">
+                    <div class="forum-item-main">
+                        <h4>Novas Metodologias para Inventário de Epífitas</h4>
+                        <span class="forum-meta">👤 Dra. Fulana Z &nbsp;•&nbsp; 🕒 5h atrás</span>
+                    </div>
+                    <div class="forum-item-stats">
+                        <div class="forum-tags">
+                            <span class="tag verde">Ecologia</span>
+                            <span class="tag cinza">Estatística</span>
+                        </div>
+                        <div class="forum-numbers">
+                            <span>💬 12</span>
+                            <span>👁️ 850</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="forum-item">
+                    <div class="forum-item-main">
+                        <h4>Processamento de Imagens de Satélite com PyTorch</h4>
+                        <span class="forum-meta">👤 Eng. Ciclano W &nbsp;•&nbsp; 🕒 Ontem</span>
+                    </div>
+                    <div class="forum-item-stats">
+                        <div class="forum-tags">
+                            <span class="tag verde">Machine Learning</span>
+                            <span class="tag azul">IA</span>
+                        </div>
+                        <div class="forum-numbers">
+                            <span>💬 45</span>
+                            <span>👁️ 2.4k</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#" class="link-acao verde" style="display: block; text-align: center; margin-top: 24px;">Ver todas as discussões</a>
+        </div>
+
+        <div class="sugestoes-grid-highlight">
+            <div class="bento-card highlight-info">
+                <span class="badge-tag green-solid">DESTAQUE DA COMUNIDADE</span>
+                <h2 style="font-size: 28px; margin: 20px 0 16px; color: #fff;">Algoritmo de Predição de Desmatamento</h2>
+                <p style="color: #a0aab2; font-size: 14px; line-height: 1.7; margin-bottom: 30px;">
+                    Uma sugestão vinda do Lab de Ecologia da UFF agora está em fase de treinamento alfa. Utiliza machine learning para prever zonas de risco baseadas em telemetria de umidade.
+                </p>
+                <div class="avatars-container">
+                    <div class="avatars-stack">
+                        <div class="avatar"></div>
+                        <div class="avatar"></div>
+                        <div class="avatar verde-solid">+12</div>
+                    </div>
+                    <span class="avatars-text">Pesquisadores envolvidos</span>
+                </div>
+            </div>
+            
+            <div class="bento-card image-only-card">
+                <img src="img/sugestao.png" alt="Mapa de Predição" class="dashboard-mini-img">
+            </div>
+        </div>
+
+    </main>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <h2 class="footer-titulo">SIMFLORA</h2>
+        <p class="footer-texto"> &copy; 2026 SIMFLORA - Sistema Integrado de monitoramento da Flora | Todos os direitos reservados.</p>
+        <p class="footer-texto">Universidade Federal Fluminense - UFF Campus Rio das Ostras</p>
+        <p class="footer-texto">Instituto de Ciência e Tecnologia - ICT</p>
+    </div>
+</footer>
+
+</body>
+</html>

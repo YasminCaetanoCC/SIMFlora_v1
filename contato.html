@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - SIMFLORA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="img/Group.svg" alt="SIMFLORA" class="logo-icon" /> SIMFLORA
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="apresentacao.html">Apresentação</a></li>
+                    <li><a href="download.html">Download</a></li>
+                    <li><a href="sugestoes.html">Sugestões</a></li>
+                    <li><a href="contato.html" class="ativo">Contato</a></li>
+                    <li><a href="login.html" class="btn-nav-destaque">Cadastre-se</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contato-main conteudo-extra-section">
+        
+        <div class="contato-hero">
+            <h1 class="titulo-principal" style="color: #2AE500; margin-bottom: 15px;">
+                Conecte-se à Rede SIMFlora
+            </h1>
+            <p class="descricao-principal" style="color: #e0f0bd; max-width: 650px;">
+                Centralizamos canais de suporte técnico, parcerias institucionais e monitoramento colaborativo.
+            </p>
+        </div>
+
+        <div class="contato-grid">
+            
+            <div class="terminal-form-card">
+                <div class="corner-top-left"></div>
+                <div class="corner-bottom-right"></div>
+                
+                <h2 class="terminal-form-title">
+                    <span class="prompt-arrow">&gt;</span> Enviar Mensagem
+                </h2>
+                
+                <form class="hacker-form" action="#" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="terminal-label">FULL_NAME</label>
+                            <input type="text" class="terminal-input" placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group">
+                            <label class="terminal-label">INSTITUTION_OR_EMAIL</label>
+                            <input type="text" class="terminal-input" placeholder="email@instituicao.org">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="terminal-label">CATEGORY</label>
+                        <select class="terminal-input">
+                            <option>Technical</option>
+                            <option>Partnership</option>
+                            <option>Data Access</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="terminal-label">MESSAGE_CONTENT</label>
+                        <textarea class="terminal-input textarea-tall" placeholder="Descreva sua solicitação ou proposta..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-terminal-submit">
+                        ENVIAR MENSAGEM <span class="arrow-right">&gt;</span>
+                    </button>
+                </form>
+            </div>
+
+            <div class="contato-sidebar">
+                
+                <div class="bento-card hq-map-card">
+                    <div class="hq-header">
+                        <div class="latency-info">
+                            <span class="icon-verde" style="font-size: 14px;">📍</span> 
+                            <strong>LATENCY: <span style="color:#fff">13ms</span></strong>
+                        </div>
+                        <div class="gps-coord">GIS_COORD: 22.9068° S, 43.1729° W</div>
+                    </div>
+                    
+                    <p class="hq-address">
+                        Universidade Federal Fluminense (UFF) - Instituto de Ciência e Tecnologia - Campus Rio das Ostras, RJ - Brasil
+                    </p>
+                    
+                    <div class="hq-map-wrapper">
+                        <span class="map-badge">NIT_HQ_01</span>
+                        <img src="img/ro.webp" alt="Mapa Base Niterói" class="hq-map-img">
+                    </div>
+                </div>
+
+                <div class="bento-card system-status-card">
+                    <div class="status-col">
+                        <span class="sys-label">SYSTEM INTEGRITY</span>
+                        <div class="sys-value verde">
+                            <span class="blink-dot"></span> SYSTEM_STATUS: OPERATIONAL
+                        </div>
+                    </div>
+                    <div class="status-col text-right">
+                        <span class="sys-label">NETWORK LATENCY</span>
+                        <div class="sys-value" style="color: #fff;">
+                            LATENCY: <span class="destaque-verde">14ms</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-links-grid">
+                    <a href="#" class="bento-card link-box">
+                        <div class="icon-verde" style="font-size: 20px; margin-bottom: 10px;">🎧</div>
+                        <h4>Technical Support</h4>
+                        <p>24/7 Ticketing System</p>
+                    </a>
+                    <a href="#" class="bento-card link-box">
+                        <div class="icon-verde" style="font-size: 20px; margin-bottom: 10px;">🔀</div>
+                        <h4>GitHub Repo</h4>
+                        <p>OSS Contributions</p>
+                    </a>
+                    <a href="#" class="bento-card link-box">
+                        <div class="icon-verde" style="font-size: 20px; margin-bottom: 10px;">📄</div>
+                        <h4>Documentation</h4>
+                        <p>API & SDK Guides</p>
+                    </a>
+                    <a href="#" class="bento-card link-box">
+                        <div class="icon-verde" style="font-size: 20px; margin-bottom: 10px;">👥</div>
+                        <h4>LinkedIn</h4>
+                        <p>Network Updates</p>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <h2 class="footer-titulo">SIMFLORA</h2>
+            <p class="footer-texto">2026 | Sistema Integrado de monitoramento da Flora</p>
+            <p class="footer-texto">Universidade Federal Fluminense - UFF</p>
+            <div class="footer-linha"></div>
+            <p class="footer-direitos">&copy; 2026 SIMFLORA. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

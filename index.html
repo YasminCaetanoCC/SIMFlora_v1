@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMFLORA - Monitoramento de Flora Fluminense</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="img/Group.svg" alt="SIMFLORA" class="logo-icon" /> SIMFLORA
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="ativo">Início</a></li>
+                    <li><a href="apresentacao.html">Apresentação</a></li>
+                    <li><a href="download.html">Download</a></li>
+                    <li><a href="sugestoes.html">Sugestões</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="login.html">Cadastre-se</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <h1 class="titulo-principal">
+                A Fronteira Digital da <br>
+                <span class="destaque-verde">Flora Fluminense</span>
+            </h1>
+            
+            <p style="text-align: justify;" class="descricao-principal">
+                A primeira plataforma integrada de monitoramento da flora fluminense. Unindo tecnologia de ponta e conhecimento local para preservar os ecossistemas do Rio de Janeiro.
+            </p>
+
+            <div class="cards-funcionalidades">
+                <div class="func-card">
+                    <div class="icone icone-verde"><img src="img/card1.png" alt="Monitoramento"></div>
+                    <div class="func-card-content">
+                        <h3>Monitoramento em Tempo Real</h3>
+                        <p>Algoritmos de visão computacional processam imagens orbitais e sensores de solo para detectar variações fenológicas instantâneas.</p>
+                        <a href="#" class="link-acao verde">EXPLORAR MÓDULO</a>
+                    </div>
+                </div>
+
+                <div class="func-card">
+                    <div class="icone icone-azul"><img src="img/card2.png" alt="Ciência Cidadã"></div>
+                    <div class="func-card-content">
+                        <h3>Ciência Cidadã Colaborativa</h3>
+                        <p>Interface gamificada para voluntários e entusiastas registrarem avistamentos, alimentando nossa base de dados com validação científica.</p>
+                        <a href="#" class="link-acao azul">PARTICIPAR AGORA</a>
+                    </div>
+                </div>
+
+                <div class="func-card">
+                    <div class="icone icone-ciano"><img src="img/card3.png" alt="Darwin Core"></div>
+                    <div class="func-card-content">
+                        <h3>Padronização Darwin Core</h3>
+                        <p>Exportação e integração total com repositórios globais como GBIF e SiBBr, garantindo interoperabilidade biológica internacional.</p>
+                        <a href="#" class="link-acao ciano">DOCUMENTAÇÃO API</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <aside class="hero-dashboard" aria-label="Dashboard do Mapa">
+            <div class="dash-header">
+                <div class="dash-titulos">
+                    <h3>Status do Ecossistema</h3>
+                    <span>Região dos Lagos, RJ</span>
+                </div>
+                <div class="badge-live">LIVE</div>
+            </div>
+
+            <div class="mapa-container">
+                <div id="map" class="leaflet-map"></div>
+                <div class="location-search">
+                    <input type="text" id="cep-input" placeholder="Digite um CEP" class="cep-input" maxlength="9">
+                    <button id="search-cep" class="search-btn" title="Buscar por CEP">📍 BUSCAR</button>
+                    <div id="location-name" class="location-name">Região dos Lagos, RJ</div>
+                </div>
+                <div class="live-tracker">
+                    <div class="monitor-chip">
+                        <span class="pulse-dot"></span> Fluxo de Dados
+                    </div>
+                    <div class="signal-grid">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+                <div class="radar-overlay">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="biodiversity-ticker">
+                    <div class="ticker-label">Últimas Espécies Detectadas:</div>
+                    <div id="species-marquee" class="species-marquee">Carregando biodiversidade...</div>
+                </div>
+            </div>
+
+            <div class="dash-status-row">
+                <div class="status-box">
+                    <div class="status-label">TEMPERATURA</div>
+                    <div class="status-valor verde" id="temp-value">--°C</div>
+                </div>
+                <div class="status-box">
+                    <div class="status-label">UMIDADE DO AR</div>
+                    <div class="status-valor ciano" id="humidity-value">--%</div>
+                </div>
+                <div class="status-box">
+                    <div class="status-label">SAÚDE DA FLORA</div>
+                    <div class="status-valor verde">94.2% <span class="unidade">↑</span></div>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <section class="conteudo-extra-section">
+        <div class="section-header-center">
+            <h2>QUEM PODE PARTICIPAR</h2>
+            <div class="linha-destaque"></div>
+        </div>
+
+        <div class="cards-grid-3">
+            <div class="info-card">
+                <span class="card-tag">VOLUNTÁRIOS</span>
+                <h3>Cidadão Comum</h3>
+                <p>Participe das coletas de campo, registre espécies e ajude a mapear a saúde dos nossos ecossistemas.</p>
+            </div>
+            <div class="info-card">
+                <span class="card-tag">PESQUISADORES</span>
+                <h3>Academia & Ciência</h3>
+                <p>Utilize nossa base de dados aberta para estudos acadêmicos e validação de espécies ameaçadas.</p>
+            </div>
+            <div class="info-card">
+                <span class="card-tag">GESTORES PÚBLICOS</span>
+                <h3>Tomada de Decisão</h3>
+                <p>Acesse relatórios técnicos e indicadores de biodiversidade para embasar políticas públicas ambientais.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="conteudo-extra-section">
+        <div class="section-header">
+            <h2>COMO FUNCIONA</h2>
+            <div class="linha-destaque"></div>
+        </div>
+
+        <div class="cards-grid-2">
+            <div class="func-card-large">
+                <div class="icon-box">📍</div>
+                <h3>Coleta de Campo Off-line</h3>
+                <p>Mapeie espécies de restinga e manguezal mesmo sem conexão. Nosso app utiliza geolocalização de alta precisão e processamento local.</p>
+            </div>
+            <div class="func-card-large">
+                <div class="icon-box">📊</div>
+                <h3>Gestão e Validação</h3>
+                <p>Dados validados por especialistas através de um dashboard intuitivo, gerando relatórios de impacto ambiental em tempo real.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="conteudo-extra-section">
+        <div class="section-header">
+            <h2>IMPACTO DO SIMFlora</h2>
+            <div class="linha-destaque"></div>
+        </div>
+
+        <div class="impacto-container">
+            <div class="impacto-imagem-wrapper">
+                <img src="img/indexfinal.png" alt="Impacto SIMFlora na floresta" class="impacto-img">
+                <div class="badge-flutuante">
+                    <div class="badge-icone">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#07120b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    </div>
+                    <div class="badge-texto">
+                        <span class="badge-numero">12.4k+</span>
+                        <span class="badge-label">REGISTROS VALIDADOS</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="impacto-texto-wrapper">
+                <p class="impacto-intro">
+                    O SIMFlora vai além dos dados estáticos. O Projeto busca a soberania tecnológica e biológica.
+                </p>
+                <ul class="impacto-lista">
+                    <li>
+                        <div class="lista-icone-check">✓</div>
+                        <div class="lista-conteudo">
+                            <h4>Soberania Tecnológica</h4>
+                            <p>Desenvolvimento de software 100% nacional adaptado aos desafios locais.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="lista-icone-check">✓</div>
+                        <div class="lista-conteudo">
+                            <h4>Proteção da Biodiversidade</h4>
+                            <p>Identificação precoce de ameaças a ecossistemas frágeis da restinga.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="lista-icone-check">✓</div>
+                        <div class="lista-conteudo">
+                            <h4>Educação e Engajamento</h4>
+                            <p>Protocolos de ciência cidadã que transformam a percepção ambiental.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="lista-icone-check">✓</div>
+                        <div class="lista-conteudo">
+                            <h4>Open Data & Transparência</h4>
+                            <p>Dados abertos para a comunidade científica global.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <h2 class="footer-titulo">SIMFLORA</h2>
+            <p class="footer-texto"> &copy; 2026 SIMFLORA - Sistema Integrado de monitoramento da Flora | Todos os direitos reservados.</p>
+            <p class="footer-texto">Universidade Federal Fluminense - UFF Campus Rio das Ostras</p>
+            <p class="footer-texto">Instituto de Ciência e Tecnologia - ICT</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
